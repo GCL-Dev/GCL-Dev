@@ -1,4 +1,4 @@
-# Gabriel César Lopes
+# Gabriel Cesar Lopes
 
 **AI Operations & Growth Builder** · Curitiba, PR (Remoto) · CNPJ ativo
 
